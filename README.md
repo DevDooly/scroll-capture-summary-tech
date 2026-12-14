@@ -1,8 +1,22 @@
 # scroll-capture-summary — 기술 아키텍처 및 기여 아카이브
 
+[**로그인 없이 데모 열기 ↗**](https://scroll-capture-summary-tech.devdooly.workers.dev/) · [학습 운영 화면](https://scroll-capture-summary-tech.devdooly.workers.dev/research) · [기술 안내와 담당 영역](https://scroll-capture-summary-tech.devdooly.workers.dev/tech)
+
+긴 시황 글을 요약하고 관심 종목의 움직임을 추적하는 협업 프로젝트입니다. **DevDooly**는 FastAPI와 Temporal로 연구 작업을 여러 PC에 배정하고, 가용 메모리에 따라 학습을 제어하며, 결과를 PostgreSQL에 기록하는 흐름을 구현했습니다. 웹 화면에서는 그 과정을 노드별로 확인할 수 있습니다.
+
+| 둘러볼 화면 | 확인할 수 있는 기능 |
+| --- | --- |
+| [시황 요약기](https://scroll-capture-summary-tech.devdooly.workers.dev/) | 예시 글 선택, 원문과 요약 비교, 관련 종목 확인 |
+| [자동매매](https://scroll-capture-summary-tech.devdooly.workers.dev/trade) | 가상 계좌의 보유 종목, 손익과 판단 이력 비교 |
+| [초단타](https://scroll-capture-summary-tech.devdooly.workers.dev/scalp) | 후보 탐색과 제외 사유, 시간대별 가격·거래량 확인 |
+| [학습](https://scroll-capture-summary-tech.devdooly.workers.dev/research) | 작업 대기열, 노드 자원, 시계열 검증, 로컬 모델 진단 |
+| [기술 안내](https://scroll-capture-summary-tech.devdooly.workers.dev/tech) | 기술명·역할 검색, 구현 영역별 설계 문서 연결 |
+
+공개 데모의 글, 글쓴이, 종목, 가격, 손익과 작업 기록은 모두 가상입니다. 방문자는 화면을 둘러볼 수 있으며 데이터 수집, 계좌 연결, 주문 및 모델 실행 기능은 제공하지 않습니다. [공개 데모 구성과 검증 방법](docs/public-demo.md)을 참고하세요.
+
 비공개 협업 프로젝트(`scroll-capture-summary`)에 사용된 **전체 기술 스택과 시스템 간 연결 구조**를 중요도 순으로 정리하고, 백엔드·자동화·분산 런타임 관점에서 **DevDooly가 직접 설계·구현한 영역**과 **협업자(`Yong-SJ`) 영역**의 경계를 명확히 기록한 기술 포트폴리오입니다.
 
-> **공개 범위 원칙**: 비공개 원본 소스코드, 인증 정보, 사내·로컬 네트워크 주소, 개인 도메인, 비공개 도메인 세부 파라미터와 수치는 포함하지 않으며, 검증된 아키텍처 구조·통신 프로토콜·장애 대응 설계 중심으로 정리했습니다.
+> **공개 범위 원칙**: 비공개 원본 소스코드, 인증 정보, 사내·로컬 네트워크 주소, 비공개 서비스 주소, 비공개 도메인 세부 파라미터와 수치는 포함하지 않으며, 검증된 아키텍처 구조·통신 프로토콜·장애 대응 설계 중심으로 정리했습니다.
 
 ---
 
