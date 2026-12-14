@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#0f766e">
+<title>시황 요약기 · DevDooly 포트폴리오</title>
+<meta name="description" content="긴 시황 글을 요약하고 관심 종목을 추적하는 협업 프로젝트입니다. 가상 데이터로 자동매매, 초단타, 분산 학습, 기술 구성을 둘러보세요.">
+<meta property="og:title" content="시황 요약기 · DevDooly 프로젝트">
+<meta property="og:description" content="시황 수집부터 모델 검증까지. 다섯 화면으로 살펴보는 읽기 전용 포트폴리오">
+<meta property="og:type" content="website">
+<link rel="icon" href="/brand.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/app.css">
+<link rel="stylesheet" href="/trade.css">
+<link rel="stylesheet" href="/study.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">본문으로 이동</a>
+<header class="bar"><div class="wrap bar-inner">
+  <a href="/" data-route class="brand" aria-label="시황 요약기 홈"><img src="/brand.svg" width="36" height="36" alt=""></a>
+  <nav id="nav" aria-label="화면 고르기"></nav>
+  <div class="right"><button id="intro" class="intro-link">프로젝트 소개</button><button class="tool" id="theme" aria-label="화면 밝기 바꾸기"></button>
+  <a class="tool" id="github" aria-label="GitHub 기술 문서 열기" target="_blank" rel="noopener noreferrer" href="https://github.com/DevDooly/scroll-capture-summary-tech"></a></div>
+</div></header>
+<main id="content" tabindex="-1" class="wrap">
+  <div class="demo-line"><span>DEMO</span>가상 데이터로 구성한 읽기 전용 화면입니다. 실제 주문이나 계좌 연결은 할 수 없습니다.</div>
+  <div id="screen"></div>
+  <noscript>프로젝트 화면을 보려면 자바스크립트를 켜 주세요. 기술 문서는 GitHub에서도 확인할 수 있습니다.</noscript>
+</main>
+<footer class="wrap base"><span>DevDooly · 협업 프로젝트</span><a href="/tech" data-route>기술과 담당 영역</a><a href="https://github.com/DevDooly/scroll-capture-summary-tech" target="_blank" rel="noopener noreferrer">GitHub ↗</a></footer>
+<dialog aria-labelledby="about-title" id="about">
+  <div class="about-head"><span class="pill">협업 프로젝트</span><button type="button" class="tool" aria-label="닫기" id="close">×</button></div>
+  <h2 id="about-title">시황 요약기</h2>
+  <p>긴 시황 글을 읽고 관심 종목의 변화를 추적하는 도구입니다. 웹에서 글과 신호를 정리하고, 시간이 오래 걸리는 학습과 검증은 여러 PC에 나눠 맡겼습니다.</p>
+  <h3>DevDooly가 맡은 일</h3>
+  <ul><li>FastAPI로 작업을 접수하고 Temporal과 n8n으로 여러 PC의 실행 순서와 재시도를 관리했습니다.</li>
+  <li>가용 메모리를 확인한 뒤 학습을 시작하도록 설계하고, 평가 결과를 PostgreSQL에 기록했습니다.</li>
+  <li>Ollama 진단과 학습 현황 화면을 연결하고, 협업 기록의 동시 수정 충돌을 막는 절차를 구현했습니다.</li></ul>
+  <p class="caption">웹 수집·요약과 거래 화면은 협업 결과입니다. 여기서는 예시 글과 고정된 시세로 화면 구성을 살펴볼 수 있습니다.</p>
+  <div class="about-actions"><a href="/research" data-route class="btn">학습 화면 보기</a><a href="/tech" data-route class="btn primary">기술 안내 보기</a></div>
+</dialog>
+</body></html>
